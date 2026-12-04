@@ -1,26 +1,16 @@
 {
   "username": "mr-rafiq",
-  "as_of": "2026-12-02",
-  "window_start": "2025-12-03",
+  "as_of": "2026-12-04",
+  "window_start": "2025-12-05",
   "public_repositories": 33,
   "original_public_repositories": 14,
   "stars_on_original_public_repositories": 9,
-  "followers": 15,
-  "contributions": 2308,
-  "active_days": 183,
-  "current_streak_days": 0,
+  "followers": 16,
+  "contributions": 2353,
+  "active_days": 187,
+  "current_streak_days": 2,
   "longest_streak_days": 14,
   "days": [
-    {
-      "date": "2025-12-03",
-      "level": 0,
-      "count": 0
-    },
-    {
-      "date": "2025-12-04",
-      "level": 1,
-      "count": 2
-    },
     {
       "date": "2025-12-05",
       "level": 1,
@@ -1794,22 +1784,22 @@
     {
       "date": "2026-11-24",
       "level": 1,
-      "count": 4
+      "count": 9
     },
     {
       "date": "2026-11-25",
-      "level": 0,
-      "count": 0
+      "level": 1,
+      "count": 5
     },
     {
       "date": "2026-11-26",
-      "level": 0,
-      "count": 0
+      "level": 1,
+      "count": 13
     },
     {
       "date": "2026-11-27",
-      "level": 0,
-      "count": 0
+      "level": 1,
+      "count": 5
     },
     {
       "date": "2026-11-28",
@@ -1835,6 +1825,16 @@
       "date": "2026-12-02",
       "level": 0,
       "count": 0
+    },
+    {
+      "date": "2026-12-03",
+      "level": 1,
+      "count": 11
+    },
+    {
+      "date": "2026-12-04",
+      "level": 1,
+      "count": 8
     }
   ],
   "sources": [
